@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.spec
+installer/
+build_support/
+installer.english-fallback.iss
+installer/*.log
